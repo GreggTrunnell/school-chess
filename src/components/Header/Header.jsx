@@ -12,6 +12,7 @@ import ListItemText from "@mui/material/ListItemText";
 import HomePage from "../HomePage/HomePage";
 import Tournaments from "../Tournaments/Tournaments";
 import LearningResources from "../LearningResources/LearningResources";
+import "./Header.css";
 
 
 export default function Header() {
@@ -62,9 +63,10 @@ export default function Header() {
       <h1 className="green-text">School Chess Association</h1>
       {/* Drawer toggle button */}
       <Button onClick={toggleDrawer(true)}>Menu</Button>
-      <img src="https://schoolchess.org/old/images/knightlogo.jpg" />
+      <div className="welcome">
+      <img className="welcome-logo" src="https://schoolchess.org/old/images/knightlogo.jpg" />
       <h2>Welcome to the SCA!</h2>
-
+</div>
       {/* Drawer itself */}
       <Drawer anchor="left" open={open} onClose={toggleDrawer(false)}>
         {drawerList}

@@ -1,0 +1,12 @@
+.welcome {
+  display: flex;
+  align-items: center;   /* vertically center the text with the image */
+  gap: 12px;             /* space between image and text */
+}
+
+.welcome-logo {
+  width: auto;           /* adjust to fit your design */
+  height: auto;
+}
+
+
